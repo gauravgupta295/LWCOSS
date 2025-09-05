@@ -5,7 +5,7 @@
     "author": "Gaurav Gupta",
     "bugs": "https://github.com/Gaurav Gupta/TEST/issues",
     "dependencies": {
-        "compression": "^1.7.4",
+        "compression": "^1.8.1",
         "express": "^4.17.1",
         "helmet": "^3.21.3",
          "easytimer.js": "^4.1.1"
