@@ -6,7 +6,7 @@
     "bugs": "https://github.com/Gaurav Gupta/TEST/issues",
     "dependencies": {
         "compression": "^1.7.4",
-        "express": "^4.17.1",
+        "express": "^4.22.1",
         "helmet": "^3.21.3",
          "easytimer.js": "^4.1.1"
     },
@@ -16,7 +16,7 @@
         "eslint": "^6.8.0",
         "husky": "^4.2.3",
         "lint-staged": "^10.0.8",
-        "lwc-services": "^2.0.1",
+        "lwc-services": "^3.2.2",
         "npm-run-all": "^4.1.5",
         "prettier": "^1.19.1"
     },
